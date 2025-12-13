@@ -2,11 +2,15 @@
 
 A new Flutter project.
 
-## Getting Started
+Flutter project.Este projeto é uma app desenvolvido em Flutter que realiza a consulta de CEPs em todo o Brasil.
+Com foco em boas práticas e interface moderna . 
+O usuário consegue:
+Inserir um CEP existente que retorna um card com: 
+-Nome de rua.
+-Nome da Cidade.
+-Nome do Estado.
+O usuário ainda consegue resetar a aplicação.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
 
 - [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
 - [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)

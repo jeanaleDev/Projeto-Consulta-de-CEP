@@ -10,6 +10,7 @@ class ViaCEPModel {
   String gia;
   String ddd;
   String siafi;
+  String? objectId;
 
   ViaCEPModel({
     required this.cep,
@@ -23,10 +24,13 @@ class ViaCEPModel {
     required this.gia,
     required this.ddd,
     required this.siafi,
+    this.objectId,
   });
 
   factory ViaCEPModel.fromJson(Map<String, dynamic> json) {
     return ViaCEPModel(
+      objectId: json['objectId'] ?? '',
+
       cep: json['cep'] ?? '',
       logradouro: json['logradouro'] ?? '',
       complemento: json['complemento'] ?? '',
@@ -54,6 +58,7 @@ class ViaCEPModel {
       gia: '',
       ddd: '',
       siafi: '',
+      objectId: '',
     );
   }
 }
